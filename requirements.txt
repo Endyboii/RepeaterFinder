@@ -1,0 +1,4 @@
+cubiomespi
+numpy
+matplotlib
+tqdm
